@@ -1,0 +1,54 @@
+
+body{
+    font-family: Arial;
+    background-color: rgb(249, 221, 249);
+}
+
+h2{
+    margin-bottom: 40px;
+}
+
+.todobox{
+    padding: 5px;
+    background-color: green;
+    color: white;
+    width: 80px;
+    border-color: transparent;
+    border-radius: 3px;
+}
+
+.todo-date{
+    padding: 4.3px;
+    margin-right: 10px;
+    background-color: rgb(255, 171, 255);
+    border: transparent;
+    font-style: italic;
+    border-radius:3px;
+}
+
+.todo-name3{
+    padding: 5px;
+    margin-right: 10px;
+    background-color: rgb(255, 171, 255);
+    border: transparent;
+    font-style: italic;
+    border-radius:3px;
+}
+
+.todo-grid,
+.todo-input{
+    margin-top: 10px;
+    display: grid;
+    grid-template-columns: 185px 134px 80px;
+    row-gap: 10px;
+    font-size: 15px;
+    align-items: center;
+    
+}
+
+.delete{
+    background-color: rgb(125, 16, 16);
+    color: white;
+    padding: 5px;
+    border-color: transparent;
+}
